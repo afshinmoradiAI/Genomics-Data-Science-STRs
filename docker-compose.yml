@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  str-app:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: str-logistic-regression
+    container_name: str-app
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./data:/data
+      - ./output:/output
